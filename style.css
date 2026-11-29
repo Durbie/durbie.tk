@@ -98,12 +98,8 @@ main {
   float: left;
 }
 
-#left-content {
+#left-content, #left-img {
   margin-left: 15px;
-}
-
-#left-img {
-  margin: 15px 0 0 15px;
 }
 
 #right {
@@ -112,7 +108,7 @@ main {
   display: flex;
   align-items: center; 
   justify-content: center;
-  height: 805px;
+  height: 790px;
 }
 
 #right h3{
