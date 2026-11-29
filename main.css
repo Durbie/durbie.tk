@@ -1,6 +1,10 @@
 main {
-  height: 795px;
+  height: 780px;
   text-align: left;
+}
+
+main h1 {
+  margin: 15px 0 15px 0;
 }
 
 @media screen and (max-width: 1000px) {
