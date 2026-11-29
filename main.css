@@ -14,14 +14,10 @@ main {
     width: auto;
   }
 
-  main img {
+  #left-img img{
     display: block;
     margin: 0 auto;
     padding-top: 35px;
-  }
-
-  #left-img{
-    margin: 0;
   }
 }
 

@@ -217,17 +217,10 @@ footer p{
 /* i hate coding for non desktop */
 
 @media screen and (max-width: 1000px) {
-  main {
+  main,nav {
     width: 100vw;
   }
 
-  main h1 {
-    font-size: 36px;
-  }
-
-  main h2 {
-    font-size: 24px;
-  }
 
  /* maybe reuse for when less than 900 but use others for less than 500. slighlty less than 900 just makes the left and right div smaller while even smaller screens use the old layout.
  
@@ -274,6 +267,14 @@ footer p{
     width: 100vw;
     height: auto;
     aspect-ratio: 16/9;
+  }
+
+  main h1 {
+    font-size: 36px;
+  }
+
+  main h2 {
+    font-size: 24px;
   }
 }
 
