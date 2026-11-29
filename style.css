@@ -217,7 +217,7 @@ footer p{
 /* i hate coding for non desktop */
 
 @media screen and (max-width: 1000px) {
-  main,nav {
+  main, nav, footer {
     width: 100vw;
   }
 
@@ -247,7 +247,7 @@ footer p{
   }
 
   main img {
-    width: 80vw;
+    width: 85vw;
   }
 
 .table-text {
@@ -288,11 +288,6 @@ footer p{
 
   nav {
     font-size: 14px;
-    width: 100vw;
-  }
-  
-  footer {
-    width: 100vw;
   }
 
   ul {

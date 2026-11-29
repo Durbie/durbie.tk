@@ -1,5 +1,5 @@
 main {
-  height: 765px;
+  height: 775px;
   text-align: left;
 }
 
@@ -10,19 +10,14 @@ main {
     text-align: left;
   }
 
-  main h2{
-    width: auto;
+  main h2, main h3 {
+    float: left;
+    width: 100vw;
   }
 
   #left-img img{
     display: block;
     margin: 0 auto;
     padding-top: 35px;
-  }
-}
-
-@media screen {
-  main h2, main h3 {
-    float: left;
   }
 }
