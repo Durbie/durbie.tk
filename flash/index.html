@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="The place for everything TheDurbie related">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flash - durbie.tk</title>
+  <link href="../style.css" rel="stylesheet" type="text/css"/>
+  <link rel="apple-touch-icon" sizes="180x180" href="../favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicons/favicon-16x16.png">
+
+  <style>
+
+      #flash {
+        width: 100%;
+        max-width: 960px;
+        aspect-ratio: 4 / 3;
+        margin: 0 auto;
+      }
+
+      #flash ruffle-player {
+        width: 100%;
+        height: 100%;
+      }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="../img/banner.png" width="550px">
+
+      <nav>
+    <img id="logo" alt="Logo" src="../img/logo.png">
+    <ul>
+      <li><a href="../">Home</a></li>
+      <li><a href="../showcase">Showcase</a></li>
+      <li><a href="../blog">Blog</a></li>
+    </ul>
+  
+    <div id="socials">
+      <span class="social-icon"><a href="https://www.youtube.com/@durbie"><img src="../img/yt.png" width="36px"></a></span>
+      <span class="social-icon"><a href="https://x.com/TheDurbie"><img src="../img/twt.png" width="36px"></a></span>
+    </div>
+  </nav>
+
+  </header>
+  
+  <main>
+    <h1>My latest toon!</h1>
+    <br>
+    <div id="flash"></div>
+    <br>
+    <h2>a little thingy i made in flash</h2>
+    <br>
+  </main>
+  <footer><p>Made by Durbie. &copy; 2026 All rights reserved.</p></footer>
+
+  <script>
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.addEventListener("load", (event) => {
+        const ruffle = window.RufflePlayer.newest();
+        const player = ruffle.createPlayer();
+        const container = document.getElementById("flash");
+        container.appendChild(player);
+        player.ruffle().load("rayndurb.swf");
+    });
+</script>
+<script src="ruffle.js"></script>
+
+</body>
+</html>
