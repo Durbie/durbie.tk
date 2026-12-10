@@ -108,7 +108,7 @@ main {
   display: flex;
   align-items: center; 
   justify-content: center;
-  height: 790px;
+  height: 100%;
 }
 
 #right h3{
